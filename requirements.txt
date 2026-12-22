@@ -1,1 +1,10 @@
-
+# Python 3.13 (Kaggle Notebooks, GPU)
+torch==2.11.0
+torchvision==0.26.0
+scikit-learn
+numpy
+pandas
+matplotlib
+pillow
+# Versions exactes de scikit-learn, numpy, pandas, matplotlib et pillow :
+# les recopier depuis la sortie de la cellule 6.8 du notebook, puis supprimer ces deux lignes de commentaire.
